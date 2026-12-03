@@ -27,3 +27,7 @@ La persona administradora puede revocar el acceso desde [las conexiones de su cu
 El uso de la información recibida de las APIs de Google se ajustará a la [Política de Datos del Usuario de los Servicios de las APIs de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de uso limitado cuando sean aplicables.
 
 Las páginas de GitHub y los servicios externos aplican también sus propias políticas de privacidad.
+
+## Condiciones de uso
+
+Esta herramienta es de uso privado para administrar el canal del titular que autoriza la conexión. No ofrece servicios a terceros, suscripciones ni cargos. El acceso se limita a las funciones autorizadas y puede revocarse desde la cuenta de Google. No garantiza disponibilidad permanente, visualizaciones, ingresos ni admisión en el Programa para Partners de YouTube. El uso de cada plataforma sigue sujeto a las condiciones de esa plataforma.
